@@ -1,0 +1,1 @@
+pyinstaller --onefile --noconsole --name "FPBooster"  --distpath "C:\Builds\FPBooster"  --workpath "C:\Builds\temp"  --icon="C:\Users\hi Maxim\PycharmProjects\FPBooster by Manavoid\ui\app_icon.ico"  --add-data="C:\Users\hi Maxim\PycharmProjects\FPBooster by Manavoid\ui\themes\*;ui/themes"  main.py
